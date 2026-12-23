@@ -1,0 +1,7 @@
+# docker compose -f docker-compose.yml -f docker-compose.dev.yml up --build
+services:
+  bookmarks:
+    build:
+      target: dev
+    volumes:
+      - ./src:/app/src
