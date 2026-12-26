@@ -120,3 +120,7 @@ CI. Everything else (`src/bookmarks`, `scripts`, Docker files) is yours to chang
 ```bash
 npm run check   # npm ci, tests, build (set DATABASE_URL for the Postgres tests)
 ```
+
+## License
+
+MIT
